@@ -14,13 +14,13 @@ return new class extends Migration
         Schema::create('lectures', function (Blueprint $table) {
             $table->id();
             $table->foreignId('course_id')->constrained()->cascadeOnDelete();
-$table->date('date');
-$table->time('start_time');
-$table->time('end_time');
-$table->string('room');
-$table->string('status')->default('scheduled'); // scheduled | cancelled
-$table->string('cancel_reason')->nullable();
-$table->text('description')->nullable();
+            $table->date('date');
+            $table->time('start_time');
+            $table->time('end_time');
+            $table->string('room');
+            $table->string('status')->default('scheduled'); 
+            $table->string('cancel_reason')->nullable();
+            $table->text('description')->nullable();
             $table->timestamps();
         });
     }

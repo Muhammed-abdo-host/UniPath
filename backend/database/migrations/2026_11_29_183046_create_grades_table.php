@@ -14,9 +14,9 @@ return new class extends Migration
         Schema::create('grades', function (Blueprint $table) {
             $table->id();
             $table->foreignId('enrollment_id')->constrained()->cascadeOnDelete();
-$table->string('item_name');
-$table->decimal('score', 5, 2);
-$table->decimal('max_score', 5, 2);
+            $table->string('item_name');
+            $table->decimal('score', 5, 2);
+            $table->decimal('max_score', 5, 2);
             $table->timestamps();
         });
     }

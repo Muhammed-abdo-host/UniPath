@@ -14,9 +14,9 @@ return new class extends Migration
         Schema::create('courses', function (Blueprint $table) {
             $table->id();
             $table->string('code')->unique();
-$table->string('name');
-$table->unsignedTinyInteger('credit_hours');
-$table->string('instructor_name');
+            $table->string('name');
+            $table->unsignedTinyInteger('credit_hours');
+            $table->string('instructor_name');
 
             $table->timestamps();
         });

@@ -14,12 +14,12 @@ return new class extends Migration
         Schema::create('assignments', function (Blueprint $table) {
             $table->id();
             $table->foreignId('course_id')->constrained()->cascadeOnDelete();
-$table->string('title');
-$table->text('description');
-$table->json('attachments')->nullable();
-$table->dateTime('due_at');
-$table->unsignedInteger('max_score');
-$table->unsignedTinyInteger('weight_percent');
+            $table->string('title');
+            $table->text('description');
+            $table->json('attachments')->nullable();
+            $table->dateTime('due_at');
+            $table->unsignedInteger('max_score');
+            $table->unsignedTinyInteger('weight_percent');
             $table->timestamps();
         });
     }

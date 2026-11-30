@@ -14,9 +14,9 @@ return new class extends Migration
         Schema::create('enrollments', function (Blueprint $table) {
             $table->id();
             $table->foreignId('user_id')->constrained()->cascadeOnDelete();
-$table->foreignId('course_id')->constrained()->cascadeOnDelete();
-$table->string('term');
-$table->unique(['user_id', 'course_id', 'term']);
+            $table->foreignId('course_id')->constrained()->cascadeOnDelete();
+            $table->string('term');
+            $table->unique(['user_id', 'course_id', 'term']);
             $table->timestamps();
         });
     }
