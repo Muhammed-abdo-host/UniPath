@@ -14,9 +14,9 @@ class LibrarySeeder extends Seeder
         $student = User::where('email', 'student@university.edu.eg')->firstOrFail();
 
         $items = [
-            ['Clean Code', 'Robert C. Martin', 'برمجة', 'حتى الكود السيئ قد يعمل، لكن الكود غير النظيف قد يعطّل فريق التطوير بالكامل. يعرض الكتاب مبادئ وممارسات عملية لكتابة كود واضح وسهل الصيانة.', 'books/clean-code.pdf', 3],
+            ['Clean Code', 'Robert C. Martin', 'برمجة', 'حتى الكود السيئ قد يعمل، لكن الكود غير النظيف قد يعطّل فريق التطوير بالكامل. يعرض الكتاب مبادئ وممارسات عملية لكتابة كود واضح وسهل الصيانة.', null, 3],
             ['Introduction to Algorithms', 'Thomas H. Cormen وآخرون', 'خوارزميات', 'المرجع الأشهر في تحليل الخوارزميات وتصميمها.', null, 3],
-            ['Android Programming', 'Bill Phillips & Chris Stewart', 'برمجة', 'دليل عملي لبناء تطبيقات أندرويد خطوة بخطوة.', 'books/android-programming.pdf', 2],
+            ['Android Programming', 'Bill Phillips & Chris Stewart', 'برمجة', 'دليل عملي لبناء تطبيقات أندرويد خطوة بخطوة.', null, 2],
             ['Artificial Intelligence', 'Stuart Russell & Peter Norvig', 'ذكاء اصطناعي', 'مقدمة شاملة في الذكاء الاصطناعي: البحث والتعلم والاستدلال.', null, 1],
         ];
 

@@ -38,6 +38,7 @@ Route::prefix('v1')->group(function (): void {
         Route::post('/assignments/{assignment}/submission', [AssignmentController::class, 'submit']);
 
         Route::get('/announcements', [AnnouncementController::class, 'index']);
+        Route::get('/announcements/{announcement}', [AnnouncementController::class, 'show']);
         Route::get('/notifications', [UserNotificationController::class, 'index']);
         Route::get('/notifications/unread-count', [UserNotificationController::class, 'unreadCount']);
         Route::post('/notifications/read-all', [UserNotificationController::class, 'readAll']);

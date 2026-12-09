@@ -21,11 +21,15 @@ class DashboardController extends Controller
         $announcement = Announcement::query()->where('published_at', '<=', now())->latest('published_at')->first();
         $pendingAssignments = Assignment::query()->whereIn('course_id', $courseIds)
             ->where('due_at', '>=', now())->whereDoesntHave('submissions', fn ($query) => $query->where('user_id', $student->id))->count();
+        $upcomingTasks = Assignment::query()->whereIn('course_id', $courseIds)->where('due_at', '>=', now())->count();
+        $lecturesToday = Lecture::query()->whereIn('course_id', $courseIds)->whereDate('date', today())->count();
 
         return response()->json([
             'user' => $student->only(['id', 'name', 'student_id', 'department', 'level']),
             'stats' => [
                 'courses' => $courseIds->count(),
+                'lectures_today' => $lecturesToday,
+                'upcoming_tasks' => $upcomingTasks,
                 'pending_assignments' => $pendingAssignments,
                 'unread_notifications' => $student->unreadUserNotifications()->count(),
             ],

@@ -9,6 +9,13 @@ use Illuminate\Http\Request;
 
 class AnnouncementController extends Controller
 {
+    public function show(Announcement $announcement): JsonResponse
+    {
+        abort_unless($announcement->published_at <= now(), 404);
+
+        return response()->json(['data' => $announcement]);
+    }
+
     public function index(Request $request): JsonResponse
     {
         $announcements = Announcement::query()

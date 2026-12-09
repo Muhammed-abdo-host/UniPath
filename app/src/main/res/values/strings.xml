@@ -1,0 +1,400 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_tagline">كل جامعتك في مكان واحد</string>
+    <string name="onboarding_skip">تخطي</string>
+    <string name="onboarding_title_one">استكشف كل شيء</string>
+    <string name="onboarding_body_one">جدولك ودرجاتك وواجباتك في مكان واحد.</string>
+    <string name="onboarding_title_two">ابقَ على اطلاع</string>
+    <string name="onboarding_body_two">تابع إعلانات جامعتك وإشعاراتك أولًا بأول.</string>
+    <string name="onboarding_title_three">أنجز خدماتك بسهولة</string>
+    <string name="onboarding_body_three">احجز كتابك، سجّل بالفعاليات، وتابع المفقودات.</string>
+    <string name="onboarding_next">التالي</string>
+    <string name="onboarding_start">ابدأ الآن</string>
+    <string name="available_copies">%1$d نسخ متاحة</string>
+    <string name="no_available_copies">لا توجد نسخ متاحة</string>
+    <string name="ui_text_b1cb2b1810bfc4d7">اكتملت المقاعد</string>
+    <string name="ui_text_a6f755b9eeb4520b">التفاصيل الأساسية</string>
+    <string name="ui_text_4ad2c1c6d01cfff2">الدرجة الكلية</string>
+    <string name="ui_text_2acc7ad0e6e206d4">الفصل الدراسي</string>
+    <string name="ui_text_9c33cdc71a8931ed">المجموع</string>
+    <string name="ui_text_e7cf455071f9ecf7">المحاضر</string>
+    <string name="ui_text_95421c28b1c111b5">الموعد</string>
+    <string name="ui_text_2b40f20964706f52">النسخ المتاحة</string>
+    <string name="ui_text_93cf0fcdb347fe20">تاريخ النشر</string>
+    <string name="ui_text_34db9afe3438c5fa">تحديث التسليم</string>
+    <string name="ui_text_890e00e03012d03a">تم الحجز</string>
+    <string name="ui_text_85509da16dbf88af">تم حجز هذا الكتاب</string>
+    <string name="ui_text_d51f9d8dbcc077ac">جديد</string>
+    <string name="ui_text_9d5633e63caa1913">حالة التسجيل</string>
+    <string name="ui_text_41d0e938de4265e2">حالة التسليم</string>
+    <string name="ui_text_0dc706d53c830622">حالة الحجز</string>
+    <string name="ui_text_82963d4deab8251e">غير متاح</string>
+    <string name="ui_text_fdb8ba844e969ae6">غير مسجل</string>
+    <string name="ui_text_97beedeb0272afe6">قائمة</string>
+    <string name="ui_text_26a306db99dba758">لا توجد نسخ متاحة</string>
+    <string name="ui_text_bef4ed10eb678a1d">لم يتم التسليم</string>
+    <string name="ui_text_3092d40ed64e012e">متاح للحجز</string>
+    <string name="ui_text_d21ba6c11c32418a">محجوز لك</string>
+    <string name="ui_text_c96603382c060927">مقروء</string>
+    <string name="ui_text_1034100ca17fe490">نص الإعلان</string>
+    <string name="ui_text_ea14f6ff8c8edb0d">وزن الواجب</string>
+    <string name="ui_text_faefebc7a00cf94a">ينتهي</string>
+    <string name="ui_text_55061dd860616538" formatted="false">+50 شركة</string>
+    <string name="ui_text_cd15d7f207684d61" formatted="false">1. جاري التحميل</string>
+    <string name="ui_text_61a4feada6752d0a" formatted="false">10:00 ص</string>
+    <string name="ui_text_19c86080cd69528b" formatted="false">10:00 ص – 11:30 ص</string>
+    <string name="ui_text_f87ca132734f573e" formatted="false">10:00 ص – 11:30 ص · المدرج الرئيسي</string>
+    <string name="ui_text_f791772669b52130" formatted="false">10:00 ص – 11:50 ص · قاعة B205</string>
+    <string name="ui_text_b185779a53428d68" formatted="false">11:00 ص – 3:00 م · قاعة أعضاء هيئة التدريس</string>
+    <string name="ui_text_64b07334fe33a246" formatted="false">12 مايو 2026 · الإدارة</string>
+    <string name="ui_text_82eb7ad2f99b14a1" formatted="false">12:00 م</string>
+    <string name="ui_text_756676a12a2b12b9" formatted="false">1:00 م – 5:00 م · مركز الأنشطة الطلابية</string>
+    <string name="ui_text_5484998df6911678" formatted="false">2. لا توجد بيانات</string>
+    <string name="ui_text_3873ef99d1abe8c8" formatted="false">240 من 300 مسجّل</string>
+    <string name="ui_text_05659c0504610f14" formatted="false">26 أكتوبر · 30 درجة</string>
+    <string name="ui_text_8d2ffea29f079f08" formatted="false">2:00 م</string>
+    <string name="ui_text_59937c33e214b34d" formatted="false">3 نسخ على الرف</string>
+    <string name="ui_text_d05c70c8af200ece" formatted="false">3. حدث خطأ</string>
+    <string name="ui_text_0654113024cd7961" formatted="false">4. لا يوجد اتصال</string>
+    <string name="ui_text_c5cb0c797e7c1171" formatted="false">464 صفحة</string>
+    <string name="ui_text_26a75b15145b48f2" formatted="false">84 مقعدًا متاحًا</string>
+    <string name="ui_text_a24e7b9983a1976e" formatted="false">8:00 ص</string>
+    <string name="ui_text_b759ee2dab7899fc" formatted="false">9:00 ص – 4:00 م · معمل تورينج، غرفة 302</string>
+    <string name="ui_text_91bc0b2f1560bb72" formatted="false">AI201 · تعلم الآلة</string>
+    <string name="ui_text_9170ccbc5dcbc8c3" formatted="false">AI230 · 3 ساعات معتمدة</string>
+    <string name="ui_text_9a17976ba44f1df9" formatted="false">AI230 · الرؤية الحاسوبية</string>
+    <string name="ui_text_0034c3f92e76025f" formatted="false">EEEE، d MMMM yyyy</string>
+    <string name="ui_text_2cb4264906c59931" formatted="false">IS220 · نظم قواعد البيانات</string>
+    <string name="ui_text_6b0d58e59a66d48b" formatted="false">MATH241 · التفاضل المتعدد</string>
+    <string name="ui_text_11735aabd336e435" formatted="false">، </string>
+    <string name="ui_text_2d87f1ce724a4112" formatted="false">آخر أخبار جامعتك</string>
+    <string name="ui_text_54351acacad7c731" formatted="false">آخر إعلان</string>
+    <string name="ui_text_e5bafd83a1f1a552" formatted="false">آخر التنبيهات والتحديثات</string>
+    <string name="ui_text_a38cc26c7b9bfe48" formatted="false">أبحاث</string>
+    <string name="ui_text_37a374882849cb74" formatted="false">أبلغ عن غرض مفقود أو اعثر على صاحبه</string>
+    <string name="ui_text_ca18ed026754601a" formatted="false">أحد</string>
+    <string name="ui_text_351fbe2baff4eca0" formatted="false">أحدث أخبار جامعتك</string>
+    <string name="ui_text_e31077e5ef32daeb" formatted="false">أربعاء</string>
+    <string name="ui_text_33425b0a4cb6488c" formatted="false">أكاديمي</string>
+    <string name="ui_text_d4f9a2d57bcbc8cd" formatted="false">أنشطة الجامعة القادمة</string>
+    <string name="ui_text_ad6ff8f7f39d0952" formatted="false">إجازة رسمية</string>
+    <string name="ui_text_ecf594c4751324f9" formatted="false">إرسال الطلب</string>
+    <string name="ui_text_ec972aace13e144c" formatted="false">إرسال رمز الاستعادة</string>
+    <string name="ui_text_3909a96b08e2205c" formatted="false">إشعارات</string>
+    <string name="ui_text_baafb132f87d6dbe" formatted="false">إضافة بلاغ جديد</string>
+    <string name="ui_text_14d5786f2e6476da" formatted="false">إعادة المحاولة</string>
+    <string name="ui_text_29909301c49a4c26" formatted="false">إعلانات الجامعة</string>
+    <string name="ui_text_9a30dc2a96b897ab" formatted="false">إلغاء</string>
+    <string name="ui_text_43b81c909fb396e3" formatted="false">إلغاء التسجيل</string>
+    <string name="ui_text_91c491f97ca1b364" formatted="false">إنشاء الحساب</string>
+    <string name="ui_text_94af91da94701b31" formatted="false">إنشاء حساب طالب جديد</string>
+    <string name="ui_text_47b50ab556515c59" formatted="false">ابحث عن الكتب المتاحة</string>
+    <string name="ui_text_a45624ddb7aa1d67" formatted="false">ابحث عن كتاب أو مؤلف</string>
+    <string name="ui_text_44bbead60d278f58" formatted="false">ابحث في الإعلانات</string>
+    <string name="ui_text_c431cb575bad7e45" formatted="false">ابنِ شبكة عصبية بسيطة لتصنيف الأرقام المكتوبة بخط اليد، ثم اكتب تقريرًا قصيرًا يشرح النتائج ودقة النموذج.</string>
+    <string name="ui_text_e09e4606044f21a7" formatted="false">اثنين</string>
+    <string name="ui_text_86dce73173e06b7b" formatted="false">اختار ملف التسليم الأول.</string>
+    <string name="ui_text_bc0efcd144163757" formatted="false">اختيار صورة شخصية</string>
+    <string name="ui_text_6d4ecd68eeacd6dc" formatted="false">اختيار ملف</string>
+    <string name="ui_text_afc8e64fce833979" formatted="false">اسم الغرض</string>
+    <string name="ui_text_aff5214b5a292e66" formatted="false">اضغط لاختيار ملف التسليم</string>
+    <string name="ui_text_47b22cf303caf948" formatted="false">اكتب ما يثبت ملكيتك للغرض</string>
+    <string name="ui_text_b74290ce11dea38b" formatted="false">الأحد</string>
+    <string name="ui_text_9d44f2a01d857bbf" formatted="false">الأخبار والتعميمات</string>
+    <string name="ui_text_05ae1ca23dcbe0ef" formatted="false">الأربعاء</string>
+    <string name="ui_text_eded8efce1bc4854" formatted="false">الأربعاء 20 مايو 2026</string>
+    <string name="ui_text_8f7f4df00d04f2d6" formatted="false">الأربعاء، 23 أكتوبر</string>
+    <string name="ui_text_bd454889e8ea5ba6" formatted="false">الأسبوع 43 · 20 – 26 أكتوبر</string>
+    <string name="ui_text_69139e9f6f7573bd" formatted="false">الإثنين</string>
+    <string name="ui_text_8ce3e0cc0601c1c9" formatted="false">الإشعارات</string>
+    <string name="ui_text_9ebdedcaed7e3029" formatted="false">الإعلانات</string>
+    <string name="ui_text_2fb61941cf1654ae" formatted="false">الإنجليزية</string>
+    <string name="ui_text_52ab09847cf82787" formatted="false">الاسم</string>
+    <string name="ui_text_ecc98e3158959f93" formatted="false">الاسم بالكامل</string>
+    <string name="ui_text_1dafbc02cb282b3e" formatted="false">الامتحان النهائي</string>
+    <string name="ui_text_4160589db202ddc6" formatted="false">البريد الجامعي</string>
+    <string name="ui_text_64a250453f6aeac0" formatted="false">البلاغات</string>
+    <string name="ui_text_a50e5beef8e36be1" formatted="false">البيانات الأساسية</string>
+    <string name="ui_text_d90c384199acedca" formatted="false">التاريخ</string>
+    <string name="ui_text_b422c85368511b0a" formatted="false">التسجيل في الفعالية</string>
+    <string name="ui_text_8a3e481b6f05cc26" formatted="false">التسليم</string>
+    <string name="ui_text_fec93bb73baa8bd1" formatted="false">التسليمات ومواعيدها</string>
+    <string name="ui_text_3a7c87ed01000280" formatted="false">التصنيف</string>
+    <string name="ui_text_bb75fc39849aff26" formatted="false">التفاصيل</string>
+    <string name="ui_text_83de9624b8d8e47f" formatted="false">التقدير</string>
+    <string name="ui_text_c9b2cc28fc2035a8" formatted="false">التقييم 4.8 من 5 (428 تقييم)</string>
+    <string name="ui_text_3e1154b18e8ae6a1" formatted="false">الثلاثاء</string>
+    <string name="ui_text_13ac74c4176ef457" formatted="false">الجامعة</string>
+    <string name="ui_text_324923502d064fee" formatted="false">الجدول</string>
+    <string name="ui_text_fa35e221b8445b45" formatted="false">الجمعة</string>
+    <string name="ui_text_c3a4749caed4a328" formatted="false">الحالة</string>
+    <string name="ui_text_74c564a4b5a661f9" formatted="false">الخميس</string>
+    <string name="ui_text_f2b21294fad13bba" formatted="false">الدخول</string>
+    <string name="ui_text_64cf7ac20736fea0" formatted="false">الدرجات</string>
+    <string name="ui_text_a461f9e755561431" formatted="false">الدرجة</string>
+    <string name="ui_text_e90253df7c9dee85" formatted="false">الدرجة: 94 من 100</string>
+    <string name="ui_text_a7c428583de0fa3c" formatted="false">الرؤية الحاسوبية</string>
+    <string name="ui_text_bfcf48307970f45a" formatted="false">الرئيسية</string>
+    <string name="ui_text_19dfb5e3ffc8d5e1" formatted="false">الرقم الجامعي</string>
+    <string name="ui_text_a49412504fd09c1c" formatted="false">السبت</string>
+    <string name="ui_text_78a30aee96c291f7" formatted="false">الطالب</string>
+    <string name="ui_text_8613e2d31794f4da" formatted="false">العودة لتسجيل الدخول</string>
+    <string name="ui_text_6990dcc57f6b6438" formatted="false">الفصل الدراسي الأول · 2026/2027</string>
+    <string name="ui_text_78e67f1996b8a1ca" formatted="false">الفعاليات</string>
+    <string name="ui_text_4caff17f1133b383" formatted="false">القادمة</string>
+    <string name="ui_text_65f276da33cf05fa" formatted="false">الكل</string>
+    <string name="ui_text_d8077e42f6e97d8a" formatted="false">الكل (8)</string>
+    <string name="ui_text_e28ef005ab68b5d9" formatted="false">الكود</string>
+    <string name="ui_text_6520b21edd4d2913" formatted="false">اللغة</string>
+    <string name="ui_text_85a1037929980efe" formatted="false">المؤلف</string>
+    <string name="ui_text_79bd421ff0fafd87" formatted="false">المادة</string>
+    <string name="ui_text_edd1a077f388e58b" formatted="false">المدرج الرئيسي</string>
+    <string name="ui_text_33d13dd169a25941" formatted="false">المرفقات</string>
+    <string name="ui_text_384f4875e5c0e22c" formatted="false">المرفقات (3)</string>
+    <string name="ui_text_9c53cb2ddd92e358" formatted="false">المعدل التراكمي</string>
+    <string name="ui_text_72574bef4ca5787c" formatted="false">المعمل</string>
+    <string name="ui_text_df4a9622bab7c045" formatted="false">المفقودات</string>
+    <string name="ui_text_e0eab788f9bf339e" formatted="false">المفقودات والمعثورات</string>
+    <string name="ui_text_f01d090c8b87960b" formatted="false">المقاعد المتاحة</string>
+    <string name="ui_text_1943d20a3589a334" formatted="false">المكان</string>
+    <string name="ui_text_9ff4670ff4464198" formatted="false">المكتبة</string>
+    <string name="ui_text_cee9f2b0adc86d29" formatted="false">الملاحظات</string>
+    <string name="ui_text_0dfcf21dedf3e787" formatted="false">المهام والتسليمات</string>
+    <string name="ui_text_64268c286fd75e1b" formatted="false">الميدتيرم الأول (E1)</string>
+    <string name="ui_text_c2869e05a016213e" formatted="false">الميدتيرم الثاني (E2)</string>
+    <string name="ui_text_9f5e79a0314994b0" formatted="false">الناشر</string>
+    <string name="ui_text_0b39fb8d555d15dd" formatted="false">النسبة</string>
+    <string name="ui_text_8b2aaea3a304ebfb" formatted="false">الواجبات</string>
+    <string name="ui_text_95023fc76e1b1460" formatted="false">الوصف</string>
+    <string name="ui_text_a3a18dc9c6f19c8f" formatted="false">الوقت</string>
+    <string name="ui_text_2422f71e7f4eadec" formatted="false">اليوم</string>
+    <string name="ui_text_d0f6edcf6d6579c3" formatted="false">بحث</string>
+    <string name="ui_text_029e4ffea6f400c1" formatted="false">برمجة</string>
+    <string name="ui_text_491ee4bb29f8add1" formatted="false">بطاقة جامعية · المكتبة المركزية · أمس</string>
+    <string name="ui_text_e25cea4a077c528e" formatted="false">بلاغ مفقودات</string>
+    <string name="ui_text_a756d747ece3642f" formatted="false">بلاغ مفقودات أو معثورات</string>
+    <string name="ui_text_9a67086eb1871028" formatted="false">بلاغاتي وطلباتي</string>
+    <string name="ui_text_4d2c761a3dea65dc" formatted="false">بيانات الطالب وخدمات الحساب</string>
+    <string name="ui_text_2db7eeea08604c33" formatted="false">بيانات_التدريب.zip</string>
+    <string name="ui_text_b1c9780c8be0383b" formatted="false">تأكد من الشبكة ثم حاول مجددًا.</string>
+    <string name="ui_text_57e87f00ead11bc2" formatted="false">تأكيد كلمة المرور</string>
+    <string name="ui_text_50918eef5e8c3aac" formatted="false">تأكيد كلمة المرور الجديدة</string>
+    <string name="ui_text_d1e7bbd9577ef014" formatted="false">تابع البلاغات وطلبات الاستلام</string>
+    <string name="ui_text_06e7ded17bce1fb5" formatted="false">تابع نتائجك ومعدل الفصل</string>
+    <string name="ui_text_bcdd75f327915409" formatted="false">تبدأ بعد 45 دقيقة</string>
+    <string name="ui_text_d1e57cc96decbaf0" formatted="false">تبدأ مواعيد التشغيل الجديدة للمكتبة هذا الأسبوع.</string>
+    <string name="ui_text_101eddc91ad89063" formatted="false">تتكرر في كل شاشة تجلب بيانات</string>
+    <string name="ui_text_31fdb442b02a335c" formatted="false">تحديث كلمة المرور</string>
+    <string name="ui_text_d810a8fa22cc3d94" formatted="false">تحديثات حسابك الجامعي</string>
+    <string name="ui_text_7e4a7d12ddd74b86" formatted="false">تحديد الكل كمقروء</string>
+    <string name="ui_text_5d4829aa862e56d2" formatted="false">تحديد كمقروء</string>
+    <string name="ui_text_4ec10c806490f9d7" formatted="false">تحميل المزيد</string>
+    <string name="ui_text_21f4744276382a6f" formatted="false">تسجيل الخروج</string>
+    <string name="ui_text_beb869eecc12ef01" formatted="false">تسجيل الدخول</string>
+    <string name="ui_text_111c200be41ed93a" formatted="false">تسليم</string>
+    <string name="ui_text_ac8bec9a66617f15" formatted="false">تسليم الواجب</string>
+    <string name="ui_text_332c2cec133b8983" formatted="false">تصميم قاعدة بيانات SQL</string>
+    <string name="ui_text_b8f318ba7ee2f346" formatted="false">تصميم واجهات المستخدم</string>
+    <string name="ui_text_4ea15ab9960cd5f0" formatted="false">تعديل الحساب</string>
+    <string name="ui_text_23ee46e37e045d5f" formatted="false">تعذر إرسال الطلب.</string>
+    <string name="ui_text_338b705f1a2804a4" formatted="false">تعذر الاتصال بالجامعة</string>
+    <string name="ui_text_17f0ebec2d042966" formatted="false">تعذر الاتصال بالخادم.</string>
+    <string name="ui_text_2ffa5965c2a4fca0" formatted="false">تعذر تحديث الإشعارات.</string>
+    <string name="ui_text_3398146b8533d55f" formatted="false">تعذر تحديث التسجيل.</string>
+    <string name="ui_text_ba8479e91d78af1a" formatted="false">تعذر تحديث الحساب.</string>
+    <string name="ui_text_61927c9148b38116" formatted="false">تعذر تحديث كلمة المرور.</string>
+    <string name="ui_text_f07e22d78cad87ff" formatted="false">تعذر تحميل البيانات.</string>
+    <string name="ui_text_14a8080c8b2876ee" formatted="false">تعذر تحميل الصفحة الرئيسية.</string>
+    <string name="ui_text_52f310cfca98c600" formatted="false">تعذر تحميل المزيد من البيانات.</string>
+    <string name="ui_text_e37436a5f77f62f9" formatted="false">تعذر تسليم الواجب.</string>
+    <string name="ui_text_c1af234312a79dd8" formatted="false">تعذر تنفيذ الطلب.</string>
+    <string name="ui_text_09c68b5a3b30af27" formatted="false">تعذر حجز الكتاب.</string>
+    <string name="ui_text_8ae930b5e32c085b" formatted="false">تعذر قراءة الملف المحدد.</string>
+    <string name="ui_text_f2c3341c4819b12e" formatted="false">تعذر نشر البلاغ.</string>
+    <string name="ui_text_47d32b03509b3289" formatted="false">تعذّر تحميل البيانات، حاول مرة أخرى.</string>
+    <string name="ui_text_311cdfd8994a6d7e" formatted="false">تعليمات_المعمل.pdf</string>
+    <string name="ui_text_86f08ceaf95dac88" formatted="false">تغلق الجامعة يوم 18 مايو بمناسبة الإجازة الرسمية.</string>
+    <string name="ui_text_473bcc4e9b467ffd" formatted="false">تغيير كلمة المرور</string>
+    <string name="ui_text_11333d3e3c63e92b" formatted="false">تفاصيل الجدول</string>
+    <string name="ui_text_87488f322a73752b" formatted="false">تفاصيل الفعالية</string>
+    <string name="ui_text_301e46b3e78bdf1d" formatted="false">تفاصيل الكتاب</string>
+    <string name="ui_text_6cd8b3c6d825c9d9" formatted="false">تفاصيل المادة</string>
+    <string name="ui_text_2b14c862d3500e51" formatted="false">تفاصيل المحاضرة</string>
+    <string name="ui_text_caa008fbc687e7ba" formatted="false">تفاصيل الواجب</string>
+    <string name="ui_text_40e4c98a1c86e3ea" formatted="false">تفاصيل فرص التدريب متاحة في مركز الوظائف.</string>
+    <string name="ui_text_322ccd45b7f543a8" formatted="false">تقنية</string>
+    <string name="ui_text_29cd04e42663824a" formatted="false">تم إرسال رمز الاستعادة إلى بريدك إذا كان مسجلًا.</string>
+    <string name="ui_text_d3221cb037afa5ed" formatted="false">تم إرسال طلب الاستلام.</string>
+    <string name="ui_text_ad2bc9a092498d5e" formatted="false">تم إلغاء التسجيل في الفعالية.</string>
+    <string name="ui_text_e97a5304cb296422" formatted="false">تم إلغاء التسجيل.</string>
+    <string name="ui_text_d442df7bbb08dbd5" formatted="false">تم اختيار صورة</string>
+    <string name="ui_text_99403f4cbd2e93af" formatted="false">تم اعتماد الجداول، راجع مواعيدك وقاعاتك.</string>
+    <string name="ui_text_ebc0da07eba2e541" formatted="false">تم اعتماد جداول امتحانات منتصف الفصل الدراسي. يمكنك مراجعة مواعيد امتحاناتك وأرقام القاعات من صفحة الجدول، وفي حال وجود تعارض يرجى التواصل مع شؤون الطلاب.</string>
+    <string name="ui_text_2b2b7f2ab581d78c" formatted="false">تم التسجيل في الفعالية.</string>
+    <string name="ui_text_67bb66b1cb585880" formatted="false">تم التسجيل.</string>
+    <string name="ui_text_5f7b65d542302dc9" formatted="false">تم التسليم</string>
+    <string name="ui_text_e6066894cf7ce850" formatted="false">تم التسليم (4)</string>
+    <string name="ui_text_3d0cd7cff92c1c30" formatted="false">تم التقييم</string>
+    <string name="ui_text_bc1d8943660df02c" formatted="false">تم تأكيد تسجيلك في ملتقى التوظيف</string>
+    <string name="ui_text_4608fef91ebb5aee" formatted="false">تم تأكيد طلبك.</string>
+    <string name="ui_text_465384f7f065a728" formatted="false">تم تحديث الإشعار.</string>
+    <string name="ui_text_3ff56f5467e98745" formatted="false">تم تحديث جدول محاضراتك</string>
+    <string name="ui_text_14c4aac3f416971d" formatted="false">تم تحديث كلمة المرور.</string>
+    <string name="ui_text_96a7b9780acc7f1c" formatted="false">تم تحديد الإشعارات كمقروءة.</string>
+    <string name="ui_text_140efeba8315258a" formatted="false">تم تسليم الواجب.</string>
+    <string name="ui_text_e908e788c50febf6" formatted="false">تم تسليمها</string>
+    <string name="ui_text_85e01b2c69dbc71b" formatted="false">تم تصحيحها</string>
+    <string name="ui_text_8b187224ef828898" formatted="false">تم تغيير كلمة المرور. سجّل الدخول من جديد.</string>
+    <string name="ui_text_a42261e05f0f4695" formatted="false">تم حجز الكتاب.</string>
+    <string name="ui_text_57fc679bd3951a3a" formatted="false">تم حفظ بيانات الحساب.</string>
+    <string name="ui_text_4f1807638f543343" formatted="false">تم نشر البلاغ.</string>
+    <string name="ui_text_d5bd3902d13ac613" formatted="false">تمرين الرؤية الحاسوبية 2</string>
+    <string name="ui_text_4bfe6281a2fc9313" formatted="false">تُعد هياكل البيانات والخوارزميات أساس علوم الحاسب وتطوير البرمجيات. تتناول المحاضرة بناء حلول قابلة للتوسع وسهلة الصيانة وفعّالة في استهلاك الموارد.</string>
+    <string name="ui_text_658e3c736235870a" formatted="false">ثلاثاء</string>
+    <string name="ui_text_e437c54f277003d2" formatted="false">جمعة</string>
+    <string name="ui_text_021fa498effe4242" formatted="false">جيد جدًا</string>
+    <string name="ui_text_a587da17ee68e3f9" formatted="false">حالات الشاشات</string>
+    <string name="ui_text_fca048f349eb3718" formatted="false">حتى الكود السيئ قد يعمل، لكن الكود غير النظيف قد يعطّل فريق التطوير بالكامل. يعرض الكتاب مبادئ وممارسات عملية لكتابة كود واضح وسهل الصيانة.</string>
+    <string name="ui_text_315431cafbd84f35" formatted="false">حجز</string>
+    <string name="ui_text_67b22f8a72f0b182" formatted="false">حجز الكتاب</string>
+    <string name="ui_text_4ec1ef3f28648a47" formatted="false">حجز نسخة ورقية</string>
+    <string name="ui_text_fb75a54a523798f1" formatted="false">حدث خطأ ما</string>
+    <string name="ui_text_6b9d4be08e663e28" formatted="false">حدّث الاسم والصورة وكلمة المرور</string>
+    <string name="ui_text_23fa3ba2eba1d129" formatted="false">حدّث بيانات حسابك الجامعي</string>
+    <string name="ui_text_19f006bcf4cb1f19" formatted="false">حساب التجربة: student@university.edu.eg · password</string>
+    <string name="ui_text_3f3089b7561ee8bc" formatted="false">حسابي</string>
+    <string name="ui_text_975961e3e0f9c1aa" formatted="false">حفظ بيانات الحساب</string>
+    <string name="ui_text_cfcd24333a08c5a2" formatted="false">حوار معمّق مع باحثين وخبراء من مختبرات الذكاء الاصطناعي حول خوارزميات التعلم التكيفي والمساعدات الذكية داخل الجامعات، يليه نقاش مفتوح وضيافة.</string>
+    <string name="ui_text_244e817d7e39e2ab" formatted="false">خميس</string>
+    <string name="ui_text_dd8bcb894e40691a" formatted="false">د. أحمد سمير · قاعة B203</string>
+    <string name="ui_text_0b1be95ca04ee0d4" formatted="false">د. سارة أحمد</string>
+    <string name="ui_text_284a19ac8783f763" formatted="false">د. سارة علي · معمل 2</string>
+    <string name="ui_text_1abea055eb01f707" formatted="false">د. محمد وجدي</string>
+    <string name="ui_text_632bcd6d39c00ef5" formatted="false">د. ياسر محمد · قاعة C305</string>
+    <string name="ui_text_2936f0a736740afa" formatted="false">دخول مجاني</string>
+    <string name="ui_text_6fe2611b3bf19510" formatted="false">درجاتي</string>
+    <string name="ui_text_142aa367a482801f" formatted="false">دليل لحرفية البرمجيات الرشيقة</string>
+    <string name="ui_text_cb822418a29d2cf8" formatted="false">رجوع</string>
+    <string name="ui_text_f62bb892a0d3fa87" formatted="false">رمز الاستعادة</string>
+    <string name="ui_text_a648ffa7360bac46" formatted="false">سبت</string>
+    <string name="ui_text_8bdd64384cde2972" formatted="false">ستظهر هنا إشعاراتك الجديدة.</string>
+    <string name="ui_text_b7b124fd9da33c48" formatted="false">سجّل الآن</string>
+    <string name="ui_text_b88404e0269ad3af" formatted="false">سجّل في الفعالية</string>
+    <string name="ui_text_40680d6cf935affa" formatted="false">سماعة لاسلكية سوداء · مبنى الهندسة · اليوم</string>
+    <string name="ui_text_83a6f741bfc01e5e" formatted="false">سنة النشر</string>
+    <string name="ui_text_068d8851ca8a9ef0" formatted="false">سُلّم في 20 أكتوبر · 45 درجة</string>
+    <string name="ui_text_4abb933f50868ebc" formatted="false">شارك البلاغات مع طلاب الجامعة</string>
+    <string name="ui_text_20ded88688c30792" formatted="false">شبكات الحاسب</string>
+    <string name="ui_text_21dd3ea3af9e19e6" formatted="false">صباح الخير، محمد</string>
+    <string name="ui_text_1f57a30df457b075" formatted="false">صدر إعلان جديد من شؤون الطلاب</string>
+    <string name="ui_text_4a98b02cfdd8ccd4" formatted="false">صدر جدول امتحانات منتصف الفصل</string>
+    <string name="ui_text_cea854a39047fdb1" formatted="false">طالب</string>
+    <string name="ui_text_0e6f9b89d05090f2" formatted="false">طلب استلام الغرض</string>
+    <string name="ui_text_d419e2fb07e7fbc1" formatted="false">عدد الصفحات</string>
+    <string name="ui_text_eb697939b4c56cb9" formatted="false">عرض التسليم</string>
+    <string name="ui_text_acc3303df08bdef0" formatted="false">عرض الدرجات</string>
+    <string name="ui_text_88ebc3ace70b86c4" formatted="false">عن الفعالية</string>
+    <string name="ui_text_18fdb8f07d16633b" formatted="false">عن الكتاب</string>
+    <string name="ui_text_c3457014fbdad7b2" formatted="false">عن المادة</string>
+    <string name="ui_text_d9269fb8c04529dc" formatted="false">عناصر التقييم</string>
+    <string name="ui_text_e171d05965da8a4e" formatted="false">عندي حساب بالفعل</string>
+    <string name="ui_text_8129596d80e0a407" formatted="false">عنصر جامعي</string>
+    <string name="ui_text_061c0b0c25f37112" formatted="false">غدًا 11:59 م</string>
+    <string name="ui_text_971e26bb4ddd2cf1" formatted="false">غدًا 11:59 م · 50 درجة</string>
+    <string name="ui_text_81b1c8f1bc8f6dc6" formatted="false">فتح واجباتي</string>
+    <string name="ui_text_00e16cc5a7249822" formatted="false">فرص تدريب جديدة</string>
+    <string name="ui_text_33d84a52f054005b" formatted="false">فعالياتي</string>
+    <string name="ui_text_12c985381efca03b" formatted="false">قائمة في موعدها</string>
+    <string name="ui_text_0714077ac374f9eb" formatted="false">قاعة A101 · السبب: اجتماع أعضاء هيئة التدريس</string>
+    <string name="ui_text_32b939e90457bd7a" formatted="false">قاعة B203 · مبنى B · الدور الثاني</string>
+    <string name="ui_text_5aaf1075a94789e0" formatted="false">قراءة</string>
+    <string name="ui_text_7296b97cb3f1865b" formatted="false">قراءة PDF</string>
+    <string name="ui_text_c0d738a1ed00521f" formatted="false">قريب الموعد</string>
+    <string name="ui_text_873e879e7179a019" formatted="false">قريبة الموعد (3)</string>
+    <string name="ui_text_d761119224ab20c2" formatted="false">قيد التنفيذ</string>
+    <string name="ui_text_8aac5fac1498ae39" formatted="false">قيد المراجعة</string>
+    <string name="ui_text_7dec143e591a08e8" formatted="false">كتب</string>
+    <string name="ui_text_4ca3b2323e51b06f" formatted="false">كتب إلكترونية</string>
+    <string name="ui_text_43619eff749d1463" formatted="false">كتبي</string>
+    <string name="ui_text_029f7e732d9b7978" formatted="false">كتبي (3)</string>
+    <string name="ui_text_f5821f4275f5c1bc" formatted="false">كل الإعلانات</string>
+    <string name="ui_text_0cd28eaa03013a0b" formatted="false">كل الكتب</string>
+    <string name="ui_text_f9b1d29128021c24" formatted="false">كل جامعتك في مكان واحد</string>
+    <string name="ui_text_b05d306b5591e1e6" formatted="false">كلمة المرور</string>
+    <string name="ui_text_202b9814ea8b3359" formatted="false">كلمة المرور الجديدة</string>
+    <string name="ui_text_e4f0784fe844bb58" formatted="false">كلمة المرور الحالية</string>
+    <string name="ui_text_817411395ce74b42" formatted="false">كلمتا المرور غير متطابقتين.</string>
+    <string name="ui_text_32e40d9b99f5d3b8" formatted="false">كيف تعيد النماذج التوليدية وأنظمة التدريس الذكية تشكيل التعليم العالي.</string>
+    <string name="ui_text_2a286d054ad30f7f" formatted="false">لا توجد إشعارات</string>
+    <string name="ui_text_97547d6d00fe4adf" formatted="false">لا توجد إعلانات جديدة</string>
+    <string name="ui_text_3f8875769bba87ca" formatted="false">لا توجد بيانات لعرضها</string>
+    <string name="ui_text_6881f7fe583edd2b" formatted="false">لا توجد محاضرات قادمة مسجلة</string>
+    <string name="ui_text_6ae3ac17a9a1b320" formatted="false">لا توجد محاضرات مسجلة</string>
+    <string name="ui_text_c2df55807ae7c117" formatted="false">لا يوجد اتصال بالإنترنت</string>
+    <string name="ui_text_e490a80977c55b97" formatted="false">مايو</string>
+    <string name="ui_text_2952754c8cddc2dc" formatted="false">مبنى B · ساحة العلوم</string>
+    <string name="ui_text_0e7b509157deaac3" formatted="false">متاح · PDF</string>
+    <string name="ui_text_ecdfabbb7106d184" formatted="false">متاح إلكترونيًا · ePub</string>
+    <string name="ui_text_eb03d2ed245b239b" formatted="false">متبقي 60 مقعدًا</string>
+    <string name="ui_text_1d03a18460e0a9f9" formatted="false">مجاني للطلاب</string>
+    <string name="ui_text_812470cebf75e2fc" formatted="false">مجموعة مسائل 5</string>
+    <string name="ui_text_7fb00c362e03436c" formatted="false">محاضرات</string>
+    <string name="ui_text_29d02490367d119b" formatted="false">محاضرات اليوم</string>
+    <string name="ui_text_67156a337b0aa918" formatted="false">محاضرة</string>
+    <string name="ui_text_08bc70b5a0da02cb" formatted="false">محاضرتك القادمة</string>
+    <string name="ui_text_5d969a71dad30cac" formatted="false">مرفوض</string>
+    <string name="ui_text_13f46a0654f016ad" formatted="false">مركز الوظائف</string>
+    <string name="ui_text_25fa9f89a54763ad" formatted="false">مسابقة البرمجة</string>
+    <string name="ui_text_f6aee102d51bbe55" formatted="false">مسجل</string>
+    <string name="ui_text_8404f6d12b12b72a" formatted="false">معثور عليه</string>
+    <string name="ui_text_9869a7fda8d37457" formatted="false">معمل الشبكات العصبية 3</string>
+    <string name="ui_text_b2bec1f4a7e1ab5a" formatted="false">مفتوحة حتى 11:00 م</string>
+    <string name="ui_text_b4e5ae7ca0e788d8" formatted="false">مفقود</string>
+    <string name="ui_text_f5fde9cba1be5f1c" formatted="false">مقبول</string>
+    <string name="ui_text_cc9a529e3c635bd8" formatted="false">مقرر CS-304</string>
+    <string name="ui_text_c2da5684d63bfcc4" formatted="false">مكتمل</string>
+    <string name="ui_text_e40468a45f6beb64" formatted="false">ملاحظات المدرس</string>
+    <string name="ui_text_1df363d66c0734ad" formatted="false">ملتقى التوظيف 2026</string>
+    <string name="ui_text_d87ae61bedd80466" formatted="false">ملغاة</string>
+    <string name="ui_text_616d302cb01644bc" formatted="false">ملغي</string>
+    <string name="ui_text_726df6aa8ba119ae" formatted="false">منذ 10 دقائق</string>
+    <string name="ui_text_0135c60ec1aafc57" formatted="false">منذ قليل</string>
+    <string name="ui_text_5008d14195b89f5f" formatted="false">مهام</string>
+    <string name="ui_text_13e514ada76bdb3a" formatted="false">مواد</string>
+    <string name="ui_text_af08a49845391481" formatted="false">مواد هذا الفصل</string>
+    <string name="ui_text_40f649abc597f97e" formatted="false">مواعيد جديدة للمكتبة</string>
+    <string name="ui_text_a593cd96e7940ff8" formatted="false">موعد التسليم</string>
+    <string name="ui_text_393ae5a45795ae33" formatted="false">موعد تسليم واجب تعلم الآلة غدًا</string>
+    <string name="ui_text_66adc806dc175acf" formatted="false">نتائج المقررات المسجل بها</string>
+    <string name="ui_text_3c1d76c93df50199" formatted="false">ندوة أكاديمية</string>
+    <string name="ui_text_fc9fa91abbb7f954" formatted="false">ندوة الأبحاث العلمية</string>
+    <string name="ui_text_150b07a9dd74c976" formatted="false">ندوة: الذكاء الاصطناعي في التعليم</string>
+    <string name="ui_text_c0c06ab42fe13f2e" formatted="false">نسخة واحدة فقط</string>
+    <string name="ui_text_bdd3483245bc07cd" formatted="false">نسيت كلمة المرور؟</string>
+    <string name="ui_text_af4e7a45b0752257" formatted="false">نشر البلاغ</string>
+    <string name="ui_text_9faa0efa9dd3f877" formatted="false">نظم قواعد البيانات</string>
+    <string name="ui_text_48854503ac621e67" formatted="false">نموذج_التقرير.docx</string>
+    <string name="ui_text_ea884d9dfcd45e0f" formatted="false">هندسة برمجيات</string>
+    <string name="ui_text_1582e84dd03aca0c" formatted="false">هياكل البيانات</string>
+    <string name="ui_text_3583aad2aa82cad2" formatted="false">واجب</string>
+    <string name="ui_text_329b161ab78d66dc" formatted="false">واجبات</string>
+    <string name="ui_text_623b4c3eaa42d4ec" formatted="false">وصف الغرض ومكانه</string>
+    <string name="ui_text_09a35f186b01e708" formatted="false">وظائف</string>
+    <string name="ui_text_c0c544f44b6d2c1e" formatted="false">وقت التسليم</string>
+    <string name="welcome_student">أهلًا، %1$s</string>
+    <string name="cancel_reason">سبب الإلغاء: %1$s</string>
+    <string name="grade_total">المجموع: %1$s من %2$s</string>
+    <string name="grade_label">التقدير %1$s</string>
+    <string name="claim_count">طلبات الاستلام: %1$d</string>
+    <string name="score_of_total">الدرجة %1$s / %2$s</string>
+    <string name="submission_received">تم التسليم</string>
+    <string name="submission_score">تم التسليم · الدرجة %1$s</string>
+    <string name="available_seats">المقاعد المتاحة: %1$d</string>
+    <string name="new_report">%1$s · بلاغ جديد</string>
+    <string name="http_error">تعذر إكمال الطلب (%1$d).</string>
+    <string name="ui_text_e8afa82d209a2753" formatted="false">محجوز</string>
+    <string name="ui_text_46ea59915eecab99" formatted="false">مفتوح</string>
+    <string name="ui_text_4cb2f0b637e3df48" formatted="false">فتح ملف PDF</string>
+    <string name="ui_text_2c3faaa8ce4631be" formatted="false">لا يوجد تطبيق لفتح ملفات PDF.</string>
+    <string name="ui_text_84791bc714986102" formatted="false">ملف الكتاب غير متاح.</string>
+</resources>
